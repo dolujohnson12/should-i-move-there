@@ -1,0 +1,13 @@
+{
+  "name": "should-i-move-there",
+  "version": "1.0.0",
+  "description": "AI-powered city relocation decision assistant",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "postinstall": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "node backend/server.js"
+  }
+}
